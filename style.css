@@ -1,0 +1,310 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #111114;
+    color:#f5f1ee;
+    line-height: 1.7;
+}
+/*nav bar*/
+#navbar{
+    background-color: #111114;
+    padding:22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #302b35;
+}
+#navbar h2{
+    color:#ff927d;
+    margin-bottom: 0;
+    font-size:27px;
+}
+#navbar ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+#navbar ul li{
+    display:inline-block;
+    margin-left: 12px;
+}
+#navbar ul li a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+#navbar ul li a:hover {
+    background-color: #ff927d;
+    color: #111114;
+}
+/*home*/
+#home{
+    background: radial-gradient(circle at 10% 35%, rgba(116, 75, 150, 0.65), transparent 45%), 
+    radial-gradient(circle at 90% 100%, rgba(116, 75, 150, 0.45), transparent 40%),
+    linear-gradient(120deg, #17151d, #111114 75%);
+    padding: 65px 6%;
+    min-height: 680px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.home-content{
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    column-gap: 50px;
+}
+#home img{
+    grid-column: 2;
+    grid-row: 1 / 7;
+    width: 350px;
+    max-width: 380px;
+    height: 380px;
+    aspect-ratio: 1 /1;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 5px solid white;
+    justify-self: center;
+    align-self: center;
+    box-shadow: 0 0 45px rgba(167, 139, 250, 0.25);
+}
+#home h1{
+    grid-column: 1;
+    grid-row: 1;
+    color: #ff927d;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+#home h2{
+    grid-column: 1;
+    grid-row: 2;
+    color:#b9a1ff;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+#home p{
+    grid-column: 1;
+    grid-row: 3;
+    max-width: 600px;
+    margin: 15px 0;
+    color: #ded9e4;
+    line-height: 1.9;
+    font-size: 17px;
+}
+#home p#welcomeMessage {
+    grid-column: 1;
+    grid-row: 6;
+    margin-top: 15px;
+    color: #b9a1ff;
+    font-weight: bold;
+    min-height: 30px;
+}
+
+#home a{
+    grid-column: 1;
+    grid-row: 4;
+    display:inline-block;
+    width: fit-content;
+    background: linear-gradient(120deg,#ff6f75, #ffa078);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 13px 28px;
+    margin-top: 15px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+#home a:hover {
+    transform: translateY(-3PX);
+    box-shadow: 0 6px 20px rgba(255, 146, 125, 0.2);
+}
+#welcomeButton {
+    grid-column: 1;
+    grid-row: 5;
+    background-color: transparent;
+    color: #ff927d;
+    border: 1px solid #ff927d;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+#welocmeMessage {
+    grid-column: 1;
+    grid-row: 6;
+    color: #b9a1ff;
+    font-weight: bold;
+}
+/*for all section */
+#about, #education, #skills, #interests, #contact {
+    background-color: #1c1a22;
+    width: 85%;
+    max-width: 1050px;
+    margin: 45px auto;
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid #393342;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+#about h2,
+#education h2,
+#skills h2,
+#interests h2,
+#contact h2 {
+    color: #ff927d;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #8e72c5;
+    padding-bottom: 12px;
+}
+#about p,
+#education p,
+#skills p,
+#interests p,
+#contact p{
+    color: #ded9e4;
+    margin-bottom: 15px;
+}
+/*lists*/
+#education ul,#skills ul {
+    margin-left: 25px;
+    margin-top: 12px;
+}
+#education ul li,#skills ul li{
+    padding: 5px 0;
+}
+/*contact*/
+#contact form{
+    margin-top: 25px;
+}
+#contact label{
+    display:block;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #f5f1ee;
+}
+#contact input, #contact textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #51485e;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    background-color: #111114;
+    color: white;
+}
+#contact input:focus,
+#contact textarea:focus{
+    outline: none;
+    border-color: #b9a1ff;
+}
+#contact textarea{
+    height: 130px;
+    resize: vertical;
+}
+#contact input[type="submit"]{
+    background-color: linear-gradient(120deg, #ff6f75, #ffa078);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+    padding: 12px 25px;
+    transition: 0.3s;
+}
+#contact input[type="submit"]:hover{
+    background-color: #ff927d;
+    color: #111114;
+}
+/*footer*/
+#footer{
+    background-color: #111114;
+    color: #c9c2d0;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 50px;
+    border-top: 1px solid #393342;
+}
+#footer p{
+    margin: 5px 0;
+    font-size: 14px;
+}
+/*resposive stying*/
+@media screen and (max-width:800px){
+#navbar {
+    flex-direction: column;
+    gap: 15px;
+}
+#navbar ul li{
+    margin: 3px;
+}
+#home{
+    padding: 45px 20px;
+}
+.home-content{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+}
+#home h1{
+    font-size: 34px;
+}
+#home img{
+    width: 240px;
+    height: 240px;
+    max-width: 100%;
+    aspect-ratio: 1 /1;
+}
+#home h2 {
+    font-size: 26px;
+}
+#home p {
+    margin: 15px auto;
+}
+#home a, #welcomeButton {
+    margin: 5px auto;
+}
+#about,
+#education,
+#skills,
+#interests,
+#contact {
+    width: 92%;
+    padding: 25px;
+    margin: 25px auto;
+}
+}
+@media screen and (max-width:480px) {
+    #navbar h2 {
+        font-size: 22px;
+    }
+    #navbar ul li{
+        display: inline-block;
+    }
+    #navbar ul li a {
+        padding: 7px 9px;
+        font-size: 13px;
+    }
+    #home h1 {
+        font-size: 29px;
+    }
+    #home img {
+        width: 190px;
+        height: 190px;
+    }
+    
+}
